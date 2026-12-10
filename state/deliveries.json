@@ -570,5 +570,12 @@
     "date": "2026-12-09",
     "kind": "daily",
     "receipt": "c7f6febd4e9e42f0a14c35afe76f0b98"
+  },
+  "2026-12-10": {
+    "quote_id": "practice-1",
+    "status": "accepted",
+    "date": "2026-12-10",
+    "kind": "daily",
+    "receipt": "1b21d89525cc4ece8e055840ef52db87"
   }
 }
