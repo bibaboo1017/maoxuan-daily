@@ -584,5 +584,12 @@
     "date": "2026-12-11",
     "kind": "daily",
     "receipt": "bdf44744347142af9849e5bc80fc98a3"
+  },
+  "2026-12-12": {
+    "quote_id": "committee-1",
+    "status": "accepted",
+    "date": "2026-12-12",
+    "kind": "daily",
+    "receipt": "81851e1faf3f4074a435b4d16b3d5bda"
   }
 }
