@@ -598,5 +598,12 @@
     "date": "2026-12-13",
     "kind": "daily",
     "receipt": "94f48ff0daa74dbda784864df97f214c"
+  },
+  "2026-12-14": {
+    "quote_id": "discipline-1",
+    "status": "accepted",
+    "date": "2026-12-14",
+    "kind": "daily",
+    "receipt": "dd4e63889e1f46e9afdbcc16573955df"
   }
 }
