@@ -605,5 +605,12 @@
     "date": "2026-12-14",
     "kind": "daily",
     "receipt": "dd4e63889e1f46e9afdbcc16573955df"
+  },
+  "2026-12-16": {
+    "quote_id": "practice-2",
+    "status": "accepted",
+    "date": "2026-12-16",
+    "kind": "daily",
+    "receipt": "e8dfc898bf3543a98ff0d853e142bfcb"
   }
 }
