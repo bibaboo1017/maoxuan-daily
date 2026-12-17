@@ -612,5 +612,12 @@
     "date": "2026-12-16",
     "kind": "daily",
     "receipt": "e8dfc898bf3543a98ff0d853e142bfcb"
+  },
+  "2026-12-17": {
+    "quote_id": "committee-2",
+    "status": "accepted",
+    "date": "2026-12-17",
+    "kind": "daily",
+    "receipt": "d82a4a65487e4d4291f6a77770c03cb2"
   }
 }
