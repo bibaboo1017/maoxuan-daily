@@ -619,5 +619,12 @@
     "date": "2026-12-17",
     "kind": "daily",
     "receipt": "d82a4a65487e4d4291f6a77770c03cb2"
+  },
+  "2026-12-18": {
+    "quote_id": "study-2",
+    "status": "accepted",
+    "date": "2026-12-18",
+    "kind": "daily",
+    "receipt": "320021c6f80d4e18b4b4ca543bec8b2f"
   }
 }
