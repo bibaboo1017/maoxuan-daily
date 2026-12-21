@@ -640,5 +640,12 @@
     "date": "2026-12-20",
     "kind": "daily",
     "receipt": "cd0bec66e3074bf68ea7cf9f2d5444ee"
+  },
+  "2026-12-21": {
+    "quote_id": "mindset-13",
+    "status": "accepted",
+    "date": "2026-12-21",
+    "kind": "daily",
+    "receipt": "0ca0123e10764504b7e1d7ba4e6aaaf5"
   }
 }
