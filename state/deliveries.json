@@ -724,5 +724,12 @@
     "date": "2027-01-01",
     "kind": "daily",
     "receipt": "9e634818be6c4da289bb65578b6c9b9d"
+  },
+  "2027-01-02": {
+    "quote_id": "mindset-25",
+    "status": "accepted",
+    "date": "2027-01-02",
+    "kind": "daily",
+    "receipt": "c0ac3652a7ea4159b3f52f7a7a6cf955"
   }
 }
